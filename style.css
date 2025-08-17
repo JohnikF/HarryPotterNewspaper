@@ -1,0 +1,15 @@
+.newsletter {
+    background-color: #eee6dd;
+    height: 1300px;
+    width: 1300px;
+    margin: auto;
+}
+
+.paper-header {
+    background-image: url(img/paper-head.PNG);
+    height: 250px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
