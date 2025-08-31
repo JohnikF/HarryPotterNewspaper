@@ -2,10 +2,11 @@
 
 .newsletter {
     background-color: #eee6dd;
-    height: 1300px;
+    height: auto;
     width: 1300px;
     margin: auto;
     padding: 50px;
+    overflow: hidden;
 }
 
 .paper-header {
@@ -28,6 +29,7 @@
     border: 2px solid black;
     padding: 30px;
     margin-top: 30px;
+    overflow: hidden;
 }
 
 .first-article {
@@ -54,4 +56,29 @@
     float: right;
     margin-bottom: 30px;
     margin-left: 30px;
+}
+
+.second-article {
+
+}
+
+.second-article-title {
+    font-size: 50px;
+    text-align: center;
+    font-family: "Berkshire Swash", serif;
+    text-shadow: 0 10px 10px black
+}
+
+.second-article-text {
+    line-height: 32px;
+    font-size: 22px;
+    font-family: "Henny Penny", system-ui;
+    text-align: justify;
+    letter-spacing: 1px;
+}
+
+.column {
+    width: 30%;
+    float: left;
+    margin: 1.5%;
 }
